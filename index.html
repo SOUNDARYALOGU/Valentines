@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine’s Day ❤️</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+  }
+
+  .page {
+    text-align: center;
+    display: none;
+  }
+
+  .page1 {
+    display: block;
+  }
+
+  h1 {
+    font-size: 36px;
+  }
+
+  p {
+    font-size: 18px;
+    margin-bottom: 30px;
+  }
+
+  .buttons {
+    position: relative;
+    width: 300px;
+    height: 200px;
+    margin: auto;
+  }
+
+  button {
+    padding: 12px 24px;
+    font-size: 16px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+  }
+
+  .yes {
+    background: #fff;
+    color: #ff4d6d;
+  }
+
+  .no {
+    position: absolute;
+    background: #ff4d6d;
+    color: #fff;
+    top: 80px;
+    left: 120px;
+    transition: all 0.2s ease;
+  }
+
+  .buttons:hover .no {
+    top: 10px;
+    left: 10px;
+  }
+
+  .buttons:hover .no:hover {
+    top: 150px;
+    left: 180px;
+  }
+
+  /* YES page using CSS only */
+  #yes:target {
+    display: block;
+  }
+
+  #yes:target ~ .page1 {
+    display: none;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- Surprise Page -->
+<div id="yes" class="page">
+  <h1>❤️ Happy Valentine’s Day ❤️</h1>
+  <p>
+    My love,  
+    You are my today, my tomorrow,  
+    and my forever.  
+    I love you endlessly 💕
+  </p>
+  <p>— Your Wife 💖</p>
+</div>
+
+<!-- Main Page -->
+<div class="page page1">
+  <h1>Hi My Love 💘</h1>
+  <p>Will you be my Valentine forever?</p>
+
+  <div class="buttons">
+    <a href="#yes"><button class="yes">YES 💕</button></a>
+    <button class="no">NO 😜</button>
+  </div>
+</div>
+
+</body>
+</html>
